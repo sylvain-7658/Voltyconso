@@ -1,6 +1,8 @@
 {
-  "name": "Copy of Suivi Conso EV VERSION WEEB",
+  "name": "Volty-Conso",
   "description": "Une application pour suivre la consommation et les coûts de recharge d'un véhicule électrique.",
-  "requestFramePermissions": [],
+  "requestFramePermissions": [
+    "camera"
+  ],
   "prompt": ""
 }

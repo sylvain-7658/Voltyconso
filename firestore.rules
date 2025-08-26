@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Les utilisateurs ne peuvent lire et écrire que leurs propres données dans leurs collections privées
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth.uid == userId;
+    }
+
+    // Les statistiques communautaires sont en lecture seule pour tous les utilisateurs authentifiés
+    // L'écriture est gérée uniquement par les Cloud Functions
+    match /communityStats/{model} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+  }
+}
+

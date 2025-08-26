@@ -1,5 +1,5 @@
 {
-  "name": "copy-of-suivi-conso-ev-version-weeb",
+  "name": "volty-conso",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,11 +11,16 @@
   "dependencies": {
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "recharts": "^3.1.0",
+    "recharts": "^2.12.7",
     "lucide-react": "^0.533.0",
     "xlsx": "^0.18.5",
     "jspdf": "^2.5.1",
-    "html2canvas": "^1.4.1"
+    "html2canvas": "^1.4.1",
+    "framer-motion": "^11.3.19",
+    "firebase": "^12.1.0",
+    "firebase-functions": "^6.4.0",
+    "firebase-admin": "^13.4.0",
+    "@google/genai": "^1.15.0"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
